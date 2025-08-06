@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "content": "The sky is blue. It is a beautiful day."
+  },
+  {
+    "id": 2,
+    "content": "The grass is green. It grows in the park."
+  },
+  {
+    "id": 3,
+    "content": "Nomic Embed is a new text embedding model from Nomic AI."
+  },
+  {
+    "id": 4,
+    "content": "Llama 3.2 is a powerful language model developed by Meta."
+  }
+]

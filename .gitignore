@@ -1,0 +1,11 @@
+# Python virtual environment
+venv/
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
